@@ -1,19 +1,22 @@
 ## Hi, I'm Martrea 👋
 
-**IT Support Technician → GRC Analyst in progress**
+**IT Support Technician → IAM Analyst in progress**
 
 🔐 CompTIA Security+ certified  
-📍 Maryland  
-🎯 Focused on Governance, Risk & Compliance | DoD/Federal roles  
-📚 Currently pursuing: ServiceNow CSA
+📍 Maryland | DC Area
+🎯 Focused on Identity & Access Management roles  
+📚 Currently pursuing: SC 300
 
-### What you'll find here
-- NIST CSF 2.0 assessments
-- Policy libraries & risk registers
-- SOC 2 readiness work
-- Third-party risk management programs
+### What I focus on
+Identity lifecycle (Joiner / Mover / Leaver): provisioning, role changes, deprovisioning
+Access control: least privilege, role-based access control (RBAC), group-based access
+Authentication: MFA, self-service password reset (SSPR), Conditional Access design
+Access governance: access reviews, audit logging, evidence and documentation
 
 ### Connect
 - LinkedIn: https://www.linkedin.com/in/martrea-marshall-8b43878a
 - Email: martreamarshall@gmail.com
 
+Project	What it shows
+Enterprise IAM Lifecycle & Access Governance Lab	Provisioning and deprovisioning, RBAC, access reviews, MFA / Conditional Access, and audit logging for a fictional company
+Microsoft Entra ID Identity Lab	User lifecycle, group-based access, MFA, and SSPR in a self-built Entra ID tenant
