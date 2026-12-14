@@ -17,6 +17,3 @@ Access governance: access reviews, audit logging, evidence and documentation
 - LinkedIn: https://www.linkedin.com/in/martrea-marshall-8b43878a
 - Email: martreamarshall@gmail.com
 
-Project	What it shows
-Enterprise IAM Lifecycle & Access Governance Lab	Provisioning and deprovisioning, RBAC, access reviews, MFA / Conditional Access, and audit logging for a fictional company
-Microsoft Entra ID Identity Lab	User lifecycle, group-based access, MFA, and SSPR in a self-built Entra ID tenant
